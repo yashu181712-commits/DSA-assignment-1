@@ -1,0 +1,1 @@
+Second smallest = 2\nSecond largest = 5
